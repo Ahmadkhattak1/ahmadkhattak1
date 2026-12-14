@@ -19,6 +19,16 @@ I like building tools that simplify workflows and automate boring stuff.
 
 ## Projects
 
+### 📡 LocalFiles - Native LAN file sharing
+Share files between Mac, Windows, iPhone and Android over your local network. PIN pairing with TLS, file previews, clipboard sharing, and folder sync.
+→ https://github.com/Ahmadkhattak1/localfiles
+
+
+### 🛜 AirBridge - AirDrop for Windows
+Send and receive files with iPhones over native Apple AirDrop from a Windows PC, using a USB Wi-Fi adapter.
+→ https://github.com/Ahmadkhattak1/AirBridge
+
+
 ### ⬇️ Awesome Downloader - Open-source download manager
 A Windows download manager with browser video capture, quality selection, and parallel downloads.
 → https://github.com/Ahmadkhattak1/awesome-downloader
@@ -34,10 +44,6 @@ A Windows download manager with browser video capture, quality selection, and pa
 
 ### 🎯 Stumbnail - Thumbnail Generator
 → https://Stumbnail.com
-
-
-### 📺 Screenchat - Chat with any page. (Extension)
-→ https://github.com/Ahmadkhattak1/ScreenChat
 
 
 ### 🗂️ Scrapify - Google Business Profile Data Scraper (Extension)
