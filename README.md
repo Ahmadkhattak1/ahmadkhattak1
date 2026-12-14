@@ -34,18 +34,6 @@ A Windows download manager with browser video capture, quality selection, and pa
 → https://github.com/Ahmadkhattak1/awesome-downloader
 
 
-### 🦞 ClawPilot - Managed Openclaw Hosting
-→ https://clawpilot-web-landing.vercel.app/
-
-
-### 📋 LiveBoard - Collaborative freeform whiteboard
-→ https://liveboard-zeta.vercel.app/
-
-
-### 🎯 Stumbnail - Thumbnail Generator
-→ https://Stumbnail.com
-
-
 ### 🗂️ Scrapify - Google Business Profile Data Scraper (Extension)
 → https://github.com/Ahmadkhattak1/scrapify-extension 
 
