@@ -3,7 +3,6 @@
 I’m a Software Engineer and Cloud Engineer. I build fast, practical software focused on shipping real products. 
 
 I like building tools that simplify workflows and automate boring stuff. 
-- 🚀 Builder  
 
 ## 🛠️ Toolbox
 
@@ -35,9 +34,4 @@ A Windows download manager with browser video capture, quality selection, and pa
 
 
 ### 🗂️ Scrapify - Google Business Profile Data Scraper (Extension)
-→ https://github.com/Ahmadkhattak1/scrapify-extension 
-
-
-## 📫 Connect
-
-- GitHub: https://github.com/ahmadkhattak1
+→ https://github.com/Ahmadkhattak1/scrapify-extension
